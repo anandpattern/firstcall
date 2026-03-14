@@ -521,11 +521,11 @@
     .steps-grid::before {
       content: '';
       position: absolute;
-      top: 40px;
-      left: 15%;
-      right: 15%;
-      height: 1px;
-      background: linear-gradient(90deg, transparent, var(--color-brand-lime-transparent), transparent);
+      top: 36px;
+      left: calc(100% / 6);
+      right: calc(100% / 6);
+      height: 2px;
+      background: var(--color-brand-lime-transparent);
     }
     .step {
       text-align: center;
@@ -1327,7 +1327,7 @@
         <span class="hero-pill"><span class="dot"></span> Microsoft Teams</span>
       </div>
       <h1>The Meeting Bot API. <span class="lime">Half the Cost.</span></h1>
-      <p class="subtitle">AI-native infrastructure for meeting bots, recording, transcription, and real-time meeting data. Built for developers and autonomous agents.</p>
+      <p class="subtitle">Record, transcribe, and stream meeting data from Zoom, Google Meet, and Teams. One API. Works with AI agents out of the box.</p>
       <div class="hero-buttons">
         <a href="#" class="btn btn-lime">Get Started Free</a>
         <a href="#" class="btn btn-outline">View Documentation</a>
@@ -1389,8 +1389,8 @@
   <div class="container">
     <div class="section-header">
       <div class="section-label">Why agentcall.dev</div>
-      <h2 class="section-title">Built for the agentic era</h2>
-      <p class="section-subtitle">Three pillars. One API. The meeting infrastructure developers actually want.</p>
+      <h2 class="section-title">Why teams switch to us</h2>
+      <p class="section-subtitle">Lower cost. Better agent support. Drop-in migration from Recall.ai.</p>
     </div>
     <div class="values-grid">
       <div class="value-card">
@@ -1402,7 +1402,7 @@
       <div class="value-card">
         <div class="icon">&#x26A1;</div>
         <h3>AI-Agent Native</h3>
-        <p>Purpose-built for autonomous AI agents. Real-time audio/video streams, webhook-driven architecture, MCP support, and agent-friendly SDKs. Your agents join, listen, speak, and act.</p>
+        <p>Real-time audio/video streams, webhook-driven events, MCP support, and agent SDKs. Your agents can join meetings, listen, speak, and take action.</p>
       </div>
       <div class="value-card">
         <div class="icon">&#x21C4;</div>
@@ -1418,8 +1418,8 @@
   <div class="container">
     <div class="section-header">
       <div class="section-label">How It Works</div>
-      <h2 class="section-title">Three lines of code. That's it.</h2>
-      <p class="section-subtitle">Send a meeting link. Get structured data. Build anything.</p>
+      <h2 class="section-title">Up and running in minutes</h2>
+      <p class="section-subtitle">One POST request. Structured meeting data back via webhooks.</p>
     </div>
     <div class="steps-grid">
       <div class="step">
@@ -1493,14 +1493,14 @@
   <div class="container">
     <div class="section-header">
       <div class="section-label">Features</div>
-      <h2 class="section-title">Everything you need to build meeting intelligence</h2>
-      <p class="section-subtitle">One API. Real-time data. Built for developers who ship fast and agents that act autonomously.</p>
+      <h2 class="section-title">What's under the hood</h2>
+      <p class="section-subtitle">Recording, transcription, real-time streams, and agent tooling — all through a single API.</p>
     </div>
     <div class="features-grid">
       <div class="feature-card">
         <span class="tag tag-lime">Core</span>
         <h3>Meeting Bot API</h3>
-        <p>Deploy meeting bots in seconds. Capture audio, video, transcripts, chat messages, and participant metadata across all platforms.</p>
+        <p>Send a meeting link, get a bot that captures audio, video, transcripts, chat messages, and participant metadata.</p>
         <ul class="feature-list">
           <li>Real-time audio/video streaming with sub-200ms latency</li>
           <li>Per-participant audio separation</li>
@@ -1513,7 +1513,7 @@
       <div class="feature-card">
         <span class="tag tag-blue">Agents</span>
         <h3>AI Agent Mode</h3>
-        <p>Built for autonomous agents that participate in meetings, not just record them. Feed real-time context to your LLM and let your agent respond.</p>
+        <p>Feed real-time meeting context to your LLM. Your agent can respond with voice, screen share, or chat — as a full participant.</p>
         <ul class="feature-list">
           <li>Real-time audio input stream for agent consumption</li>
           <li>Output media: agents speak, share screen, send chat</li>
@@ -1538,7 +1538,7 @@
       <div class="feature-card">
         <span class="tag tag-orange">Developer</span>
         <h3>SDKs & Developer Tools</h3>
-        <p>First-class SDKs for Python, Node.js, Go, and Ruby. Type-safe, well-documented. Average integration time: 30 minutes.</p>
+        <p>SDKs for Python, Node.js, Go, and Ruby. Type-safe, well-documented, with async support where it matters.</p>
         <ul class="feature-list">
           <li>Python SDK with async support and type hints</li>
           <li>Node.js/TypeScript SDK with full type definitions</li>
@@ -1556,8 +1556,8 @@
   <div class="container">
     <div class="section-header">
       <div class="section-label">Pricing</div>
-      <h2 class="section-title">Simple, transparent pricing</h2>
-      <p class="section-subtitle">Pay only for what you use. No minimums. No surprises. 50% less than the leading alternative.</p>
+      <h2 class="section-title">Pricing</h2>
+      <p class="section-subtitle">Usage-based. No minimums. 50% less than Recall.ai.</p>
     </div>
     <div class="pricing-grid">
       <div class="price-card">
@@ -1686,8 +1686,8 @@
   <div class="container">
     <div class="section-header">
       <div class="section-label">For AI Agents</div>
-      <h2 class="section-title">The meeting API designed for autonomous agents</h2>
-      <p class="section-subtitle">Your AI agents shouldn't just listen. They should participate, decide, and act.</p>
+      <h2 class="section-title">First-class agent support</h2>
+      <p class="section-subtitle">Agents that join meetings, speak, and take action — not just record.</p>
     </div>
 
     <div class="agent-grid">
@@ -1812,8 +1812,8 @@
 <!-- FINAL CTA -->
 <section class="final-cta">
   <div class="container">
-    <h2>Ready to <span class="lime">build</span>?</h2>
-    <p>Start free with 10 hours of recording. No credit card required. Deploy your first bot in under 5 minutes.</p>
+    <h2>Try it <span class="lime">free</span></h2>
+    <p>10 hours of recording included. No credit card required.</p>
     <div class="hero-buttons" style="justify-content:center;">
       <a href="#" class="btn btn-lime">Get Started Free</a>
       <a href="#" class="btn btn-outline">Talk to Sales</a>
@@ -1827,7 +1827,7 @@
     <div class="footer-grid">
       <div class="footer-brand">
         <div class="logo">agent<span class="accent">call</span></div>
-        <p>The AI-native meeting bot API.<br>50% cheaper. Built for agents. Zero lock-in.</p>
+        <p>Meeting bot API for developers.<br>50% cheaper than Recall.ai.</p>
       </div>
       <div class="footer-col">
         <h4>Product</h4>
