@@ -522,10 +522,11 @@
       content: '';
       position: absolute;
       top: 36px;
-      left: calc(100% / 6);
-      right: calc(100% / 6);
+      left: calc((100% - 96px) / 6);
+      right: calc((100% - 96px) / 6);
       height: 2px;
       background: var(--color-brand-lime-transparent);
+      z-index: 0;
     }
     .step {
       text-align: center;
@@ -545,6 +546,7 @@
       color: var(--color-brand-lime);
       margin: 0 auto 24px;
       position: relative;
+      z-index: 1;
     }
     .step h3 {
       font-size: 18px;
@@ -596,15 +598,20 @@
       transform: translateY(-4px);
     }
     .platform-icon {
-      width: 64px;
-      height: 64px;
+      width: 140px;
+      height: 80px;
       display: flex;
       align-items: center;
       justify-content: center;
+      margin-bottom: 8px;
     }
     .platform-icon svg {
-      width: 48px;
-      height: 48px;
+      max-height: 64px;
+      max-width: 130px;
+    }
+    .platform-icon .logo-zoom {
+      height: 40px;
+      width: auto;
     }
     .platform-card .name {
       font-size: 16px;
@@ -1451,11 +1458,17 @@
     <div class="platform-grid">
       <div class="platform-card">
         <div class="platform-icon">
-          <svg viewBox="0 0 48 48" fill="none">
-            <rect width="48" height="48" rx="8" fill="rgba(191,255,43,0.08)"/>
-            <path d="M14 18h20v12H14z" stroke="#bfff2b" stroke-width="2" fill="none"/>
-            <circle cx="24" cy="24" r="4" fill="#bfff2b" opacity="0.6"/>
-            <path d="M20 34h8" stroke="#bfff2b" stroke-width="2" stroke-linecap="round"/>
+          <!-- Google Meet -->
+          <svg width="76" height="56" viewBox="6 18 78 64" fill="none">
+            <rect x="10" y="20" width="52" height="60" rx="8" fill="#34A853"/>
+            <rect x="10" y="20" width="26" height="52" fill="#4285F4"/>
+            <path d="M36 20h18c4.4 0 8 3.6 8 8v22H36V20z" fill="#FBBC04"/>
+            <path d="M10 20h26v30L10 20z" fill="#EA4335"/>
+            <path d="M10 50v22c0 4.4 3.6 8 8 8h18V50H10z" fill="#1967D2"/>
+            <rect x="24" y="36" width="24" height="28" fill="white"/>
+            <path d="M62 38l18-14v52l-18-14V38z" fill="#34A853"/>
+            <path d="M62 38l10-8v8H62z" fill="#188038"/>
+            <path d="M62 62l10 8v-8H62z" fill="#188038"/>
           </svg>
         </div>
         <span class="name">Google Meet</span>
@@ -1463,10 +1476,14 @@
       </div>
       <div class="platform-card">
         <div class="platform-icon">
-          <svg viewBox="0 0 48 48" fill="none">
-            <rect width="48" height="48" rx="8" fill="rgba(191,255,43,0.08)"/>
-            <rect x="12" y="16" width="24" height="16" rx="2" stroke="#bfff2b" stroke-width="2" fill="none"/>
-            <path d="M20 16v-2a4 4 0 018 0v2M16 32v2M32 32v2" stroke="#bfff2b" stroke-width="2" stroke-linecap="round"/>
+          <!-- Microsoft Teams -->
+          <svg width="64" height="64" viewBox="0 0 56 56" fill="none">
+            <circle cx="38" cy="14" r="5.5" fill="#7b83eb"/>
+            <path d="M42 22h7a2.5 2.5 0 012.5 2.5v8a5.5 5.5 0 01-5.5 5.5h-.5A2.5 2.5 0 0143 35.5V24.5A2.5 2.5 0 0042 22z" fill="#5059c9"/>
+            <circle cx="26" cy="16" r="6.5" fill="#7b83eb"/>
+            <path d="M35 24a2.5 2.5 0 012.5 2.5v10a10 10 0 01-20 0v-10A2.5 2.5 0 0120 24h15z" fill="#5059c9"/>
+            <rect x="10" y="23" width="20" height="20" rx="2.5" fill="#4f52b2"/>
+            <path d="M16.5 28h7v2.5H22v7h-3v-7h-2.5V28z" fill="white"/>
           </svg>
         </div>
         <span class="name">Microsoft Teams</span>
@@ -1474,11 +1491,9 @@
       </div>
       <div class="platform-card">
         <div class="platform-icon">
-          <svg viewBox="0 0 48 48" fill="none">
-            <rect width="48" height="48" rx="8" fill="rgba(191,255,43,0.08)"/>
-            <circle cx="24" cy="24" r="10" stroke="#bfff2b" stroke-width="2" fill="none"/>
-            <path d="M20 22a4 4 0 018 0v4a4 4 0 01-8 0v-4z" fill="#bfff2b" opacity="0.4"/>
-            <path d="M24 14v-2M24 36v-2M14 24h-2M36 24h-2" stroke="#bfff2b" stroke-width="1.5" stroke-linecap="round" opacity="0.4"/>
+          <!-- Zoom -->
+          <svg class="logo-zoom" viewBox="-12.7143 -4.762 110.1906 28.572">
+            <path fill-rule="evenodd" fill="#2D8CFF" d="M69.012 5.712c.324.559.43 1.195.465 1.91l.046.953v6.664l.047.954c.094 1.558 1.243 2.71 2.813 2.808l.949.047V8.575l.047-.953c.039-.707.144-1.355.473-1.918a3.806 3.806 0 016.59.012c.324.559.425 1.207.464 1.906l.047.95v6.667l.047.954c.098 1.566 1.238 2.718 2.813 2.808l.949.047V7.622a7.62 7.62 0 00-7.617-7.62 7.6 7.6 0 00-5.715 2.581A7.61 7.61 0 0065.715.001c-1.582 0-3.05.48-4.266 1.309C60.707.482 59.047.001 58.094.001v19.047l.953-.047c1.594-.105 2.746-1.226 2.808-2.808l.051-.954V8.575l.047-.953c.04-.719.14-1.351.465-1.914a3.816 3.816 0 013.297-1.898 3.81 3.81 0 013.297 1.902zM3.809 19.002l.953.046h14.285l-.047-.95c-.129-1.566-1.238-2.71-2.809-2.812l-.953-.047h-8.57l11.426-11.43-.047-.949c-.074-1.582-1.23-2.725-2.809-2.812l-.953-.043L0 .001l.047.953c.125 1.551 1.25 2.719 2.808 2.809l.954.047h8.57L.953 15.24l.047.953c.094 1.57 1.227 2.707 2.809 2.808zM54.355 2.789a9.523 9.523 0 010 13.469 9.53 9.53 0 01-13.472 0c-3.719-3.719-3.719-9.75 0-13.469A9.518 9.518 0 0147.613 0a9.525 9.525 0 016.742 2.79zM51.66 5.486a5.717 5.717 0 010 8.082 5.717 5.717 0 01-8.082 0 5.717 5.717 0 010-8.082 5.717 5.717 0 018.082 0zM27.625 0a9.518 9.518 0 016.73 2.79c3.72 3.718 3.72 9.75 0 13.468a9.53 9.53 0 01-13.472 0c-3.719-3.719-3.719-9.75 0-13.469A9.518 9.518 0 0127.613 0zm4.035 5.484a5.717 5.717 0 010 8.083 5.717 5.717 0 01-8.082 0 5.717 5.717 0 010-8.082 5.717 5.717 0 018.082 0z"/>
           </svg>
         </div>
         <span class="name">Zoom</span>
